@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">VoltGrid</string>
+    <string name="widget_name">VoltGrid Charging Widget</string>
+    <string name="widget_description">Shows real-time Charging Power (W) and Time to 100% via BatteryManager</string>
+</resources>

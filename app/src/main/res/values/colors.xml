@@ -1,0 +1,9 @@
+<resources>
+    <color name="vg_bg">#07090E</color>
+    <color name="vg_surface">#0E131C</color>
+    <color name="vg_border">#1C2433</color>
+    <color name="vg_text">#F8FAFC</color>
+    <color name="vg_muted">#94A3B8</color>
+    <color name="vg_emerald">#10B981</color>
+    <color name="vg_cyan">#06B6D4</color>
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.VoltGrid" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@color/vg_bg</item>
+        <item name="android:navigationBarColor">@color/vg_bg</item>
+        <item name="android:windowBackground">@color/vg_bg</item>
+    </style>
+</resources>
